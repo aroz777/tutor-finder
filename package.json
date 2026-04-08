@@ -1,0 +1,55 @@
+{
+  "name": "tutor-finder",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3001",
+    "build": "next build",
+    "start": "next start -p 3001",
+    "lint": "next lint",
+    "create-admin": "node scripts/create-admin.js",
+    "socket": "node scripts/start-socket-server.js",
+    "dev:all": "concurrently \"npm run dev\" \"npm run socket\"",
+    "start-all": "node scripts/start-all.js"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.5.0",
+    "@stripe/react-stripe-js": "^3.5.1",
+    "@stripe/stripe-js": "^6.1.0",
+    "bcryptjs": "^3.0.2",
+    "dotenv": "^17.2.1",
+    "jsonwebtoken": "^9.0.2",
+    "lucide-react": "^0.483.0",
+    "mongoose": "^8.12.1",
+    "next": "^14.2.31",
+    "next-auth": "^4.24.11",
+    "react": "^18",
+    "react-dom": "^18",
+    "react-hot-toast": "^2.5.2",
+    "socket.io": "^4.8.1",
+    "stripe": "^17.7.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.11",
+    "@types/jsonwebtoken": "^9.0.9",
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "autoprefixer": "^10.4.21",
+    "eslint": "^9",
+    "eslint-config-next": "15.2.2",
+    "postcss": "^8.5.3",
+    "tailwindcss": "^4.0.14",
+    "typescript": "^5"
+  },
+  "description": "TutorFinder is a web and mobile application designed to connect students and parents with qualified tutors.",
+  "main": "server/index.js",
+  "keywords": [
+    "tutor",
+    "education",
+    "learning",
+    "teaching"
+  ],
+  "author": "",
+  "license": "MIT"
+}
